@@ -4,4 +4,3 @@
 
 *   Доделываем верстку сайта на HTML + CSS до конца
 
-🔗 https://itlogia.ru/intensive/front
